@@ -1,3 +1,4 @@
+
 if block ~ ~ ~ furnace[facing=north] run summon armor_stand ~ ~-0.5 ~ {
     Rotation:[180.0f,0.0f],
     Tags:[
@@ -71,4 +72,4 @@ if block ~ ~ ~ furnace[facing=west] run summon armor_stand ~ ~-0.5 ~ {
     }
 }
 
-setblock ~ ~ ~ barrel[facing=up]{CustomName:{"translate":"block.smithed.crafter.gui","font":"smithed.crafter:gui","color":"white","with":[{"translate":"block.smithed.crafter","color":"#3F3F3F","font":"minecraft:default"}]}}
+setblock ~ ~ ~ barrel[facing=up]{CustomName:{"translate":"block.smithed.crafter.gui","font":"smithed.crafter:gui","color":"white","with":[{"translate":"block.smithed.crafter","color":"#3F3F3F","font":"minecraft:default"}]},components:{"minecraft:custom_data":{unjank:{container_id:"smithed.crafter:crafter"}}}}
