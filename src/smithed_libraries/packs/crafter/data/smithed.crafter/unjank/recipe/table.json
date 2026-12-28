@@ -1,0 +1,15 @@
+{
+    "category": "smithed.crafter:crafter",
+    "slots": {
+        "grid_0_0": {"source": {"type": "unjank:tag", "tag": "minecraft:logs"}, "match": {"items": "#minecraft:logs"}},
+        "grid_0_1": {"source": {"type": "unjank:tag", "tag": "minecraft:logs"}, "match": {"items": "#minecraft:logs"}},
+        "grid_0_2": {"source": {"type": "unjank:tag", "tag": "minecraft:logs"}, "match": {"items": "#minecraft:logs"}},
+        "grid_1_0": {"source": {"type": "unjank:tag", "tag": "minecraft:logs"}, "match": {"items": "#minecraft:logs"}},
+        "grid_1_1": {"source": {"type": "unjank:item", "item": {"id": "minecraft:crafting_table"}}},
+        "grid_1_2": {"source": {"type": "unjank:tag", "tag": "minecraft:logs"}, "match": {"items": "#minecraft:logs"}},
+        "grid_2_0": {"source": {"type": "unjank:item", "item": {"id": "minecraft:smooth_stone"}}},
+        "grid_2_1": {"source": {"type": "unjank:item", "item": {"id": "minecraft:smooth_stone"}}},
+        "grid_2_2": {"source": {"type": "unjank:item", "item": {"id": "minecraft:smooth_stone"}}},
+        "result": {"source": "smithed.crafter:table"}
+    }
+}
