@@ -1,5 +1,7 @@
 execute unless block ~ ~ ~ barrel run function smithed.crafter:impl/block/table/break
 
+execute if entity @s[tag=!smithed.crafter.container_id] if block ~ ~ ~ barrel run function smithed.crafter:impl/block/table/set_container_id
+
 execute if block ~ ~ ~ barrel[open=true] run function smithed.crafter:impl/block/table/open_tick
 
 execute if block ~ ~ ~ barrel[open=false] if entity @s[tag=smithed.open] run function smithed.crafter:impl/block/table/reset
