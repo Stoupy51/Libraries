@@ -1,0 +1,7 @@
+{
+    "type": "unjank:loot",
+    "loot": "smithed.crafter:blocks/table",
+    "after": {
+        "items": "minecraft:crafting_table"
+    }
+}
